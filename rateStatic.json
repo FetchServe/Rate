@@ -1,178 +1,178 @@
 [
     {
         "symbol": "ADA-USDT",
-        "lastPrice": "0.1181",
-        "highPrice24h": "0.1228",
-        "lowPrice24h": "0.1175",
-        "changeRate": "-0.0182",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "0.1198",
+        "highPrice24h": "0.1226",
+        "lowPrice24h": "0.1167",
+        "changeRate": "-0.0131",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "ALGO-USDT",
-        "lastPrice": "0.0925",
-        "highPrice24h": "0.1019",
-        "lowPrice24h": "0.0917",
-        "changeRate": "-0.085",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "0.0973",
+        "highPrice24h": "0.1018",
+        "lowPrice24h": "0.091",
+        "changeRate": "-0.0347",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "ATOM-USDT",
-        "lastPrice": "0.8924",
-        "highPrice24h": "0.9464",
-        "lowPrice24h": "0.8887",
-        "changeRate": "-0.0406",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "0.9303",
+        "highPrice24h": "0.9365",
+        "lowPrice24h": "0.886",
+        "changeRate": "-0.0024",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "AVAX-USDT",
-        "lastPrice": "5.532",
-        "highPrice24h": "5.66",
-        "lowPrice24h": "5.457",
-        "changeRate": "0.0047",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "5.655",
+        "highPrice24h": "5.687",
+        "lowPrice24h": "5.45",
+        "changeRate": "0.0163",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "BCH-USDT",
-        "lastPrice": "177.56",
-        "highPrice24h": "183.46",
-        "lowPrice24h": "176.52",
-        "changeRate": "-0.0171",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "176",
+        "highPrice24h": "183.04",
+        "lowPrice24h": "173.51",
+        "changeRate": "-0.026",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "BTC-USDT",
-        "lastPrice": "42895.4",
-        "highPrice24h": "45856.6",
-        "lowPrice24h": "42670",
-        "changeRate": "-0.0475",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "44002",
+        "highPrice24h": "45232.9",
+        "lowPrice24h": "42510.4",
+        "changeRate": "-0.0223",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "CAKE-USDT",
-        "lastPrice": "1.331",
+        "lastPrice": "1.368",
         "highPrice24h": "1.387",
-        "lowPrice24h": "1.323",
-        "changeRate": "-0.0104",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lowPrice24h": "1.32",
+        "changeRate": "0.0044",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "DASH-USDT",
-        "lastPrice": "25.83",
+        "lastPrice": "26.41",
         "highPrice24h": "27.92",
-        "lowPrice24h": "25.6",
-        "changeRate": "-0.0293",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lowPrice24h": "25.37",
+        "changeRate": "-0.0145",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "DGB-USDT",
-        "lastPrice": "0.002147",
-        "highPrice24h": "0.0026",
-        "lowPrice24h": "0.0021",
-        "changeRate": "-0.0155",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "0.002102",
+        "highPrice24h": "0.002262",
+        "lowPrice24h": "0.002083",
+        "changeRate": "-0.0304",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "DOGE-USDT",
-        "lastPrice": "0.0429",
-        "highPrice24h": "0.04558",
-        "lowPrice24h": "0.04262",
-        "changeRate": "-0.0381",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "0.04396",
+        "highPrice24h": "0.04517",
+        "lowPrice24h": "0.04261",
+        "changeRate": "-0.02",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "DOT-USDT",
-        "lastPrice": "0.5264",
+        "lastPrice": "0.5256",
         "highPrice24h": "0.5545",
-        "lowPrice24h": "0.5231",
-        "changeRate": "-0.033",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lowPrice24h": "0.5191",
+        "changeRate": "-0.0297",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "ETC-USDT",
-        "lastPrice": "4.438",
+        "lastPrice": "4.436",
         "highPrice24h": "4.6917",
         "lowPrice24h": "4.3802",
-        "changeRate": "-0.0165",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "changeRate": "-0.0264",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "ETH-USDT",
-        "lastPrice": "1318.22",
-        "highPrice24h": "1422.37",
-        "lowPrice24h": "1309.68",
-        "changeRate": "-0.0476",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "1356.83",
+        "highPrice24h": "1414.66",
+        "lowPrice24h": "1304.74",
+        "changeRate": "-0.0325",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "LINK-USDT",
-        "lastPrice": "6.7939",
-        "highPrice24h": "7.1894",
-        "lowPrice24h": "6.745",
-        "changeRate": "-0.0225",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "6.9265",
+        "highPrice24h": "7.0848",
+        "lowPrice24h": "6.7114",
+        "changeRate": "-0.0165",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "LTC-USDT",
-        "lastPrice": "40.5",
+        "lastPrice": "40.15",
         "highPrice24h": "42.91",
-        "lowPrice24h": "39.04",
-        "changeRate": "0.0318",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lowPrice24h": "39.95",
+        "changeRate": "-0.0017",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "QTUM-USDT",
-        "lastPrice": "0.533",
+        "lastPrice": "0.538",
         "highPrice24h": "0.556",
-        "lowPrice24h": "0.532",
-        "changeRate": "-0.0255",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lowPrice24h": "0.523",
+        "changeRate": "-0.0128",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "SHIB-USDT",
-        "lastPrice": "0.000003057",
-        "highPrice24h": "0.000003184",
-        "lowPrice24h": "0.000003034",
-        "changeRate": "-0.0276",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "0.000003072",
+        "highPrice24h": "0.000003168",
+        "lowPrice24h": "0.000003028",
+        "changeRate": "-0.02",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "SOL-USDT",
-        "lastPrice": "53.99",
-        "highPrice24h": "56.55",
-        "lowPrice24h": "53.62",
-        "changeRate": "-0.0243",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "54.46",
+        "highPrice24h": "56.22",
+        "lowPrice24h": "52.98",
+        "changeRate": "-0.0233",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "TRX-USDT",
-        "lastPrice": "0.2796",
+        "lastPrice": "0.2809",
         "highPrice24h": "0.2832",
-        "lowPrice24h": "0.2784",
-        "changeRate": "0.0043",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lowPrice24h": "0.2786",
+        "changeRate": "0.0032",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "UNI-USDT",
-        "lastPrice": "3.7384",
-        "highPrice24h": "3.9717",
-        "lowPrice24h": "3.7091",
-        "changeRate": "-0.0247",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "3.8211",
+        "highPrice24h": "3.8956",
+        "lowPrice24h": "3.6762",
+        "changeRate": "-0.0167",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "XLM-USDT",
-        "lastPrice": "0.1128",
-        "highPrice24h": "0.1202",
-        "lowPrice24h": "0.1125",
-        "changeRate": "-0.0456",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "0.1135",
+        "highPrice24h": "0.1185",
+        "lowPrice24h": "0.1118",
+        "changeRate": "-0.0421",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     },
     {
         "symbol": "XRP-USDT",
-        "lastPrice": "0.72421",
-        "highPrice24h": "0.76082",
-        "lowPrice24h": "0.72001",
-        "changeRate": "-0.0271",
-        "lastUpdated": "2026-12-16 15:44:08 UTC"
+        "lastPrice": "0.7338",
+        "highPrice24h": "0.75382",
+        "lowPrice24h": "0.71532",
+        "changeRate": "-0.0247",
+        "lastUpdated": "2026-12-16 22:50:39 UTC"
     }
 ]
